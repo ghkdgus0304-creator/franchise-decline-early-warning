@@ -1,0 +1,3 @@
+커피 전환점(엄밀): 372 68 0.798 0.707
+2023 커피 200+ 브랜드 수 27 상위6 모두 감소: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+그림 저장: ['fig01_decline_trend.png', 'fig02_time_split.png', 'fig03_test_auc.png', 'fig04_subgroups.png', 'fig05_ablation.png', 'fig06_importance.png', 'fig07_label_sensitivity.png', 'fig08_calibration.png', 'fig09_coffee_cases.png']

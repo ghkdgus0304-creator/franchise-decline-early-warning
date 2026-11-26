@@ -1,0 +1,18 @@
+# macOS · 편집기
+.DS_Store
+.Rhistory
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 압축 안 된 원자료(GitHub 100MB 한도 초과) — 압축본 .csv.gz만 저장소에 둔다
+data/raw/**/*.csv
+
+# 인증키
+.env
+*.key

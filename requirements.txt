@@ -1,0 +1,7 @@
+# 실행 확인 환경: Python 3.13.9
+# scikit-learn 1.9에서는 2016~2017년에 값이 없는 '작년 증감률' 열 때문에 학습이 멈춘다(README 참고) → 1.8.0 고정
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy
+scipy
+matplotlib

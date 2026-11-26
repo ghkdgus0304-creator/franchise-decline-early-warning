@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>중간발표 피드백 반영 결과</title>
+<style>
+/* 학회 가이드라인: 본문 10pt, 소제목(핵심문장) 10pt 이상, 시각자료 포함 15쪽 이내, 시각자료 밑에 번호 + 간략한 설명 */
+@page { size: A4; margin: 16mm 16mm 15mm 16mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font-family: "Apple SD Gothic Neo", sans-serif; font-size: 8pt; color: #898781; } }
+* { box-sizing: border-box; }
+body { font-family: "Apple SD Gothic Neo", "AppleGothic", sans-serif; font-size: 10pt; line-height: 1.6; color: #1b1b1a; word-break: keep-all; overflow-wrap: break-word; margin: 0; }
+h1, h2, h3 { color: #0b0b0b; break-after: avoid; }
+h2 { font-size: 15pt; line-height: 1.3; margin: 22px 0 8px; padding-bottom: 5px; border-bottom: 2px solid #0b0b0b; }
+h2.newpage { break-before: page; margin-top: 0; }
+h3 { font-size: 11.5pt; line-height: 1.4; margin: 15px 0 5px; }
+h3 .no { color: #2a78d6; margin-right: 4px; }
+p { margin: 4px 0 7px; }
+ul, ol { margin: 3px 0 7px; padding-left: 18px; }
+li { margin: 1.5px 0; }
+b, strong { font-weight: 700; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 2px; font-size: 8.8pt; line-height: 1.42; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+th, td { border: 1px solid #dcdbd4; padding: 3px 5px; vertical-align: top; text-align: left; }
+th { background: #f1f0eb; font-weight: 700; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.hl td { background: #eef4fc; font-weight: 700; }
+td.grp { background: #fafaf7; font-weight: 700; }
+.cap { font-size: 8.8pt; color: #3d3c39; line-height: 1.45; margin: 3px 0 11px; }
+.cap b { color: #0b0b0b; }
+figure { margin: 8px 0 0; break-inside: avoid; }
+figure img { display: block; margin: 0 auto; }
+figure .cap { margin-top: 4px; }
+.w100 img { width: 100%; } .w90 img { width: 90%; } .w85 img { width: 85%; } .w80 img { width: 80%; } .w75 img { width: 75%; } .w70 img { width: 70%; }
+.tbl { }
+.keep { break-inside: avoid; }
+table + .cap { break-before: avoid-page; }
+.box { border: 1px solid #d5e3f6; border-left: 4px solid #2a78d6; background: #f3f7fd; padding: 8px 12px; margin: 8px 0 10px; break-inside: avoid; }
+.box p:first-child, .box ul:first-child { margin-top: 0; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.box.warn { border-color: #f5d9cc; border-left-color: #eb6834; background: #fdf5f1; }
+.formula { font-size: 9.6pt; background: #f1f0eb; padding: 5px 10px; margin: 5px 0 8px; border-radius: 3px; }
+.small { font-size: 8.8pt; color: #3d3c39; }
+.two { display: flex; gap: 14px; align-items: flex-start; break-inside: avoid; }
+.two > * { flex: 1; min-width: 0; }
+/* 첫 쪽 */
+.top { font-size: 9pt; color: #52514e; letter-spacing: 0.02em; }
+.rule { height: 3px; background: #0b0b0b; width: 56px; margin: 14px 0 12px; }
+h1 { font-size: 22pt; line-height: 1.3; margin: 0 0 6px; }
+.sub { font-size: 12pt; color: #2b2b2a; line-height: 1.5; margin-bottom: 12px; }
+.meta { width: 100%; font-size: 9pt; margin: 0 0 12px; }
+.meta td { border: none; border-bottom: 1px solid #e1e0d9; padding: 4px 4px; }
+.meta td:first-child { color: #52514e; width: 16%; }
+.toc { columns: 2; column-gap: 26px; font-size: 9.4pt; line-height: 1.75; }
+.toc div { break-inside: avoid; }
+.toc .l2 { padding-left: 13px; color: #52514e; font-size: 8.8pt; line-height: 1.55; }
+.ph { border: 1px dashed #b5b4ab; background: #fafaf7; color: #6a6964; padding: 8px 12px; margin: 5px 0 8px; min-height: 26mm; }
+.appx table { font-size: 8.3pt; line-height: 1.3; }
+.appx th, .appx td { padding: 2px 5px; }
+.ph b { color: #1b1b1a; }
+</style>
+<style>
+.fb { border: 1px dashed #b5b4ab; background: #fafaf7; color: #3d3c39; padding: 6px 11px; margin: 4px 0 8px; font-size: 9.2pt; }
+.fb b { color: #1b1b1a; }
+</style></head><body>
+<div class="top">CODE 5기 1조 · 프랜차이즈 브랜드 쇠퇴 조기 경보 모델</div>
+<div class="rule"></div>
+<h1>중간발표 피드백 반영 결과</h1>
+<div class="sub">연도별 EDA, 경고 기준, 거시경제 변수, 점주 교체를 실험으로 확인했다</div>
+<table class="meta">
+<tr><td>작성일</td><td>2026년 11월 19일</td></tr>
+<tr><td>기준 모델</td><td>v2(제출본과 같음): 그래디언트 부스팅, 변수 25개, 시험(2021~2023) AUC 0.765</td></tr>
+<tr><td>재현</td><td><code>src/11a_fetch_macro.py</code> → <code>src/11_feedback_experiments.py</code> → <code>reports/feedback_results.json</code>, 그림 <code>reports/figures_feedback/</code></td></tr>
+</table>
+
+<div class="box"><p><b>요약</b></p><ul>
+<li><b>EDA를 더했다.</b> 다음 해 감소 비율이 40% 이상인 업종이 2016→2017년 5개에서 2023→2024년 11개로 늘었다(그림 1). 유행 메뉴는 급등 뒤 급락하는 경우가 많다. 대만카스테라는 204곳에서 8곳으로(2016→2017), 탕후루는 795곳에서 150곳으로(2023→2024) 줄었다(그림 2).</li>
+<li><b>경고 기준을 바꿔도 모델이 낫다.</b> 해마다 위험 상위 5~50%를 경고하는 모든 경우에 정밀도와 재현율이 기준선보다 높다(표 4). 놓침 1건을 오경보 3건만큼의 손해로 보고 검증 기간에서 기준을 고르면, 시험 기간 비용이 기준선보다 21% 적다(표 5).</li>
+<li><b>새 변수는 본 모델에 넣지 않았다.</b> 업종·연도 변수 3개와 거시경제 변수 6개 모두 미리 정한 검증 기준(+0.003)을 넘지 못했다(검증 -0.0014, -0.0004). 시험 AUC 차이도 ±0.001 안팎이었다(표 3).</li>
+<li><b>사업자(점주) 교체는 상권정보로 볼 수 없다.</b> 상권정보에는 사업자번호가 없다. 같은 뜻인 공정위 '명의변경 수'로 보면 효과가 작고 집단마다 방향이 다르며, 모델에서 빼도 성능이 같다(그림 4).</li>
+</ul></div>
+
+<div class="box"><p><b>2026-11-22 추가.</b> 이 문서의 실험에 이어 메뉴 단위 유행 변수, 메뉴 수요 예측, 업종별 서비스업생산지수와 경기 민감도, 서울 인허가로 추정한 점주 교체, 대안 방법(회귀·최근 가중 등)을 더 시험했다(src/14~17). 결과는 제출본 3.10~3.13절에 정리했고, 본 모델은 그대로다.</p></div>
+<h2>0. 실험 원칙</h2>
+<p>새 변수나 새 기준을 시험 기간(2021~2023) 결과를 보고 고르면 시험 점수가 실제보다 좋아 보인다. 그래서 아래 규칙을 실행 전에 코드에 적어 두었다.</p>
+<ul>
+<li><b>채택은 검증 기간(2018~2020)으로만 정한다.</b> 새 변수 묶음은 기준(변수 25개) 대비 검증 평균 AUC가 +0.003 이상 오르고, 검증 3년 중 2년 이상에서 나아질 때만 채택한다.</li>
+<li><b>모델 설정은 고정한다.</b> v2에서 고른 그래디언트 부스팅(학습률 0.03, 깊이 3, 잎 40, 반복 300)을 그대로 쓴다.</li>
+<li><b>시험 점수는 모든 묶음에 대해 한 번 계산해 참고로만 보고한다.</b> 경고 기준(2장)도 검증 기간 예측으로 고르고, 고른 기준을 시험 기간에 그대로 적용한다.</li>
+<li><b>기준 모델 재현.</b> v2와 같은 환경(Python 3.13.9, scikit-learn 1.8.0, pandas 3.0.2)에서 검증 0.765, 시험 0.7647로 v2 보고값(0.765, 0.765)과 같았다.</li>
+</ul>
+
+<h2>1. 피드백 1 — 연도별 EDA와 업종·유행 분석</h2>
+<div class="fb"><b>피드백.</b> 연도별로 테이블을 나눠서 EDA를 해 보고 모델에 반영하면 더 좋을 듯. 예) 연도별로 유행했던 음식, 업종 분석, 연도별 브랜드 수요 예측, 미래에 있을 브랜드 예측</div>
+
+<h3><span class="no">1.1</span>다음 해 감소 비율은 2022년 이후 대부분의 업종에서 올랐다</h3>
+<p>분석 표본 14,768행을 업종(15개)과 데이터 연도로 나눠 다음 해 10% 이상 감소 비율을 구했다(그림 1). 감소 비율이 40% 이상인 업종은 2016→2017년 5개, 2020→2021년 3개였다가 2023→2024년 11개로 늘었다. 8년 평균은 주점(47.5%)이 가장 높고 음료 (커피 외)(44.0%), 제과제빵(39.2%) 순이다. 피자(30.1%), 아이스크림/빙수(31.5%), 커피(31.9%)가 가장 낮다. 커피는 해마다 26~36%로 안정적이지만, 음료(커피 외)는 27~64%로 출렁임이 크다.</p>
+<figure class="w85"><img src="../figures_feedback/fb1_industry_year.png" alt="업종×연도 다음 해 감소 비율">
+<div class="cap"><b>그림 1.</b> 업종×데이터 연도별 다음 해 10% 이상 감소 비율(%). 괄호는 8년 합계 행 수다. 한 칸의 행이 30개 미만이면 숫자를 흐리게 표시했다. 업종은 8년 평균이 높은 순이다.</div></figure>
+
+<h3><span class="no">1.2</span>유행 메뉴는 급등 뒤 급락하는 경우가 많다</h3>
+<p>공정위 업종 분류는 15개뿐이라 탕후루 같은 메뉴는 '기타 외국식'이나 '기타 외식'에 섞인다. 그래서 브랜드명 또는 공정위 '주요상품'의 첫 번째 메뉴에 해당 단어가 들어간 브랜드를 메뉴별로 묶었다. 여러 메뉴를 나열한 브랜드(예: 주요상품이 '커피, 요거트 아이스크림'인 커피 브랜드)가 섞이지 않게 첫 번째 메뉴만 봤고, 한 해라도 걸린 브랜드는 모든 해를 셌다(그림 2, 표 1).</p>
+<figure class="w100"><img src="../figures_feedback/fb2_trend_menu.png" alt="유행 메뉴별 가맹점 수 추이">
+<div class="cap"><b>그림 2.</b> 유행 메뉴별 해당 브랜드의 가맹점 수 합계(데이터 연도 2016~2024). 주황 막대는 가장 많았던 해다. 단어로 묶었으므로 대표 브랜드가 빠지거나 다른 브랜드가 섞일 수 있다.</div></figure>
+<table><thead><tr><th>메뉴</th><th class="n">가장 많았던 해</th><th class="n">그해 가맹점 수</th><th class="n">다음 해 가맹점 수</th><th class="n">다음 해 10% 이상 감소 비율(10곳 이상 행)</th></tr></thead><tbody>
+<tr><td>대만카스테라</td><td class="n">2016</td><td class="n">204</td><td class="n">8</td><td class="n">71.4% (7행)</td></tr><tr><td>생과일주스</td><td class="n">2016</td><td class="n">1,273</td><td class="n">1,117</td><td class="n">62.5% (56행)</td></tr><tr><td>마라탕</td><td class="n">2024</td><td class="n">2,211</td><td class="n">—</td><td class="n">26.5% (113행)</td></tr><tr><td>샐러드·포케</td><td class="n">2024</td><td class="n">1,262</td><td class="n">—</td><td class="n">30.3% (76행)</td></tr><tr><td>탕후루</td><td class="n">2023</td><td class="n">795</td><td class="n">150</td><td class="n">60.0% (5행)</td></tr><tr><td>요거트 아이스크림</td><td class="n">2024</td><td class="n">1,072</td><td class="n">—</td><td class="n">21.1% (19행)</td></tr><tr class="hl"><td>외식 전체</td><td></td><td></td><td></td><td class="n">37.0% (14,768행)</td></tr></tbody></table>
+<div class="cap"><b>표 1.</b> 유행 메뉴별 정점과 감소 비율. '다음 해 가맹점 수'가 빈칸인 메뉴는 정점이 2024년이라 2025년 말 자료가 아직 일부만 공개됐다. 감소 비율은 2016~2023년 행 중 가맹점 10곳 이상인 행으로 계산했다.</div>
+<p>이미 꺼진 유행(대만카스테라, 생과일주스, 탕후루)은 다음 해 감소 비율이 60~71%로 외식 전체(37.0%)보다 훨씬 높다. 아직 커지는 중인 메뉴(마라탕, 샐러드·포케, 요거트 아이스크림)는 21~30%로 낮다. 요거트 아이스크림은 449곳(2023년)에서 1,072곳(2024년)으로 한 해 만에 2.4배가 됐다. 탕후루(43곳 → 795곳)와 비슷한 급등이라, 2025년 말 자료가 다 나오면 확인할 대상이다. 다만 메뉴별 행 수가 5~113개로 작아 비율은 참고용이다.</p>
+
+<h3><span class="no">1.3</span>업종×연도 변수 3개를 넣어도 검증 성능은 오르지 않았다</h3>
+<p>피드백의 '업종 분석'을 모델에 반영하려고, 그해 말까지의 공정위 자료로 만들 수 있는 업종×연도 변수 3개를 가설과 함께 정했다(표 2). 브랜드 수와 신규 브랜드는 가맹점 1곳 이상인 모든 외식 브랜드로 셌다.</p>
+<table><thead><tr><th style="width:24%">변수</th><th>정의</th><th style="width:38%">가설</th></tr></thead><tbody>
+<tr><td>업종 브랜드 수 증가율</td><td>같은 해 같은 업종의 브랜드 수, t / t-1 - 1</td><td>브랜드가 몰리는 업종은 경쟁이 심해져 곧 줄어든다</td></tr>
+<tr><td>업종 신규 브랜드 비율</td><td>같은 해 같은 업종 브랜드 중 공정위 자료에 처음 나온 비율</td><td>신규 진입이 많은 업종은 유행을 타고 있어 거품이 꺼질 수 있다</td></tr>
+<tr><td>업종 가맹점 총수 증가율</td><td>같은 해 같은 업종의 가맹점 수 합계, t / t-1 - 1</td><td>업종 전체 수요가 늘면 개별 브랜드도 덜 준다</td></tr>
+</tbody></table>
+<div class="cap"><b>표 2.</b> 업종×연도 변수. 업종 신규 브랜드 비율은 2016년이 모두 '첫 등장'이라 2017년부터 계산했다.</div>
+<table><thead><tr><th>변수 묶음</th><th class="n">검증 평균 AUC</th><th class="n">기준 대비</th><th class="n">나아진 해</th><th>채택</th><th class="n">시험 AUC</th><th class="n">시험 하락 전환 브랜드</th><th class="n">시험 차이 95% CI</th><th class="n">2024(참고)</th></tr></thead><tbody>
+<tr class="hl"><td>기준(변수 25개)</td><td class="n">0.7650</td><td class="n">—</td><td class="n">—</td><td>—</td><td class="n">0.7647</td><td class="n">0.7253</td><td class="n">—</td><td class="n">0.7777</td></tr>
+<tr><td>+ 업종×연도 3개</td><td class="n">0.7636</td><td class="n">-0.0014</td><td class="n">1/3</td><td>아니오</td><td class="n">0.7658</td><td class="n">0.7262</td><td class="n">[0.000, +0.002]</td><td class="n">0.7766</td></tr>
+<tr><td>+ 거시경제 6개(3장)</td><td class="n">0.7647</td><td class="n">-0.0004</td><td class="n">0/3</td><td>아니오</td><td class="n">0.7645</td><td class="n">0.7252</td><td class="n">[-0.001, +0.001]</td><td class="n">0.7764</td></tr>
+<tr><td>+ 둘 다</td><td class="n">0.7639</td><td class="n">-0.0011</td><td class="n">1/3</td><td>아니오</td><td class="n">0.7650</td><td class="n">0.7261</td><td class="n">[-0.001, +0.002]</td><td class="n">0.7757</td></tr>
+<tr><td>- 명의변경률(4장, 진단용)</td><td class="n">0.7647</td><td class="n">-0.0004</td><td class="n">1/3</td><td>—</td><td class="n">0.7647</td><td class="n">0.7254</td><td class="n">[0.000, 0.000]</td><td class="n">0.7778</td></tr>
+</tbody></table>
+<div class="cap"><b>표 3.</b> 변수 묶음 실험. 채택은 검증 열로만 정했다(+0.003 이상, 3년 중 2년 이상 개선). 시험 열은 참고용이고, 신뢰구간은 브랜드 단위 블록 부트스트랩(1,000회)으로 구한 '기준 대비' 차이다. 2024년 열은 정답(2025년 말)이 일부만 공개된 행이다.</div>
+<p>업종×연도 변수는 검증 평균 AUC를 0.0014 낮췄고, 3년 중 1년만 나아져 채택하지 않았다. 시험 AUC는 0.0011 높았지만 신뢰구간 [0.000, +0.002]가 0을 포함한다. 효과가 없는 이유는 두 가지로 본다. 첫째, 업종 수준 정보는 이미 '업종 중앙 증감률'과 '업종 중앙 종료·해지율'로 들어 있고, 이 변수들이 속한 ④ 묶음의 기여도 0이었다(제출본 3.7절). 둘째, 업종 분류가 15개로 거칠어 유행 메뉴의 급등·급락이 업종 평균에 묻힌다(1.2절).</p>
+
+<h3><span class="no">1.4</span>'연도별 브랜드 수요 예측'과 '미래 브랜드 예측'</h3>
+<ul>
+<li><b>브랜드 수요:</b> 이 모델의 정답(다음 해 가맹점 수가 10% 이상 줄었는가)이 이미 브랜드별 '다음 해 수요'의 대리 지표다. 수요의 크기 자체를 맞히는 회귀는 증감률 분포의 꼬리가 매우 두꺼워 택하지 않았다(제출본 2.4절).</li>
+<li><b>미래 브랜드:</b> 아직 등장하지 않은 브랜드는 공정위 자료에 나오기 전 정보가 없어 예측할 수 없다. 메뉴·업종 단위로 '다음 해 신규 브랜드 수'를 예측하는 것은 가능하지만, 업종 15개 × 8년 = 120행이라 표본이 작다. 1.2절의 유행 메뉴 추이를 서비스의 '업종·메뉴 동향' 화면으로 보여 주는 쪽이 현실적이다.</li>
+</ul>
+
+<h2>2. 피드백 2 — 0/1을 나누는 기준</h2>
+<div class="fb"><b>피드백.</b> AUC 관련: 0, 1 나누는 기준을 단순히 0.5로 잡기보다는 도메인 지식을 반영해서 여러 가지 시도해 보기</div>
+
+<h3><span class="no">2.1</span>AUC는 기준을 정하지 않는 지표이고, 경고 기준은 따로 정한다</h3>
+<p>AUC는 0.5 같은 특정 기준으로 0/1을 나눈 결과가 아니다. 가능한 모든 기준에서의 성적을 한 숫자로 요약한 값이다. 감소 브랜드와 비감소 브랜드를 한 쌍 뽑았을 때 감소 쪽 위험 점수가 더 높을 확률이다. 그래서 기준을 바꿔도 AUC는 그대로다. 실제로 경고를 낼 때는 기준이 필요하므로, 제출본은 확률 0.5 대신 '해마다 위험 상위 10%·30%'(서비스 등급)를 썼다. 이 기준을 세 방향으로 바꿔 봤다.</p>
+
+<h3><span class="no">2.2</span>해마다 경고하는 비율을 바꿔도 모델이 매번 낫다</h3>
+<figure class="w90"><img src="../figures_feedback/fb5_threshold.png" alt="상위 k% 경고의 정밀도와 재현율">
+<div class="cap"><b>그림 3.</b> 해마다 위험 상위 k%를 경고할 때의 정밀도와 재현율(시험 2021~2023, 6,894행).</div></figure>
+<table><thead><tr><th class="n">상위 k%</th><th class="n">정밀도 모델</th><th class="n">정밀도 기준선</th><th class="n">차이</th><th class="n">재현율 모델</th><th class="n">재현율 기준선</th><th class="n">차이</th></tr></thead><tbody>
+<tr><td class="n">5%</td><td class="n">83.2%</td><td class="n">80.9%</td><td class="n">+2.3%p</td><td class="n">10.5%</td><td class="n">10.2%</td><td class="n">+0.3%p</td></tr><tr><td class="n">10%</td><td class="n">78.1%</td><td class="n">75.4%</td><td class="n">+2.7%p</td><td class="n">19.7%</td><td class="n">19.0%</td><td class="n">+0.7%p</td></tr><tr><td class="n">20%</td><td class="n">72.6%</td><td class="n">70.2%</td><td class="n">+2.4%p</td><td class="n">36.6%</td><td class="n">35.4%</td><td class="n">+1.2%p</td></tr><tr><td class="n">30%</td><td class="n">66.9%</td><td class="n">63.4%</td><td class="n">+3.5%p</td><td class="n">50.5%</td><td class="n">47.9%</td><td class="n">+2.6%p</td></tr><tr><td class="n">40%</td><td class="n">62.1%</td><td class="n">57.1%</td><td class="n">+5.0%p</td><td class="n">62.5%</td><td class="n">57.5%</td><td class="n">+5.0%p</td></tr><tr><td class="n">50%</td><td class="n">57.7%</td><td class="n">52.6%</td><td class="n">+5.1%p</td><td class="n">72.6%</td><td class="n">66.2%</td><td class="n">+6.4%p</td></tr></tbody></table>
+<div class="cap"><b>표 4.</b> 상위 k% 경고(시험). 정밀도는 경고 중 실제로 10% 이상 줄어든 비율, 재현율은 실제 감소 2,738건 중 경고한 비율이다. 상위 10%·30%의 맞힘은 제출본 3.5절(표 11)과 같다. 기준선은 같은 점수(증감률 0 또는 미관측)가 많아, 상위 40% 이상에서는 동점 처리 방식에 따라 맞힘이 수십 건 달라질 수 있다.</div>
+<p>모든 k에서 모델의 정밀도와 재현율이 높다. 차이는 상위 30% 이상에서 커진다(정밀도 +3.5~5.1%p, 재현율 +2.6~6.4%p). 기준선은 경고를 올해 줄어든 브랜드부터 쓰는데, 그런 브랜드는 시험 기간 행의 37.5%뿐이다. 경고 범위가 그보다 넓어지면 기준선은 올해 증감률로는 잘 구별되지 않는 브랜드(하락 전환 브랜드 AUC 0.583, 미관측 0.500)까지 경고해야 한다.</p>
+
+<h3><span class="no">2.3</span>놓침을 더 무겁게 볼수록 모델의 이점이 커진다</h3>
+<p>도메인 지식을 반영하는 방법으로 '손해의 무게'를 넣었다. 예비 가맹점주에게 놓침(곧 줄어들 브랜드와 계약)은 가맹비·인테리어 등 초기 투자 손실로 이어진다. 오경보(괜찮은 브랜드를 한 번 더 확인)는 확인하는 시간이 들 뿐이다. 그래서 놓침 1건의 손해를 오경보 c건으로 놓고(c = 1, 2, 3, 5), 검증 기간 비용(c × 놓침 + 오경보)이 가장 작은 상위 k%를 모델과 기준선이 각자 고르게 했다. 그 k를 시험 기간에 그대로 적용했다(표 5).</p>
+<table><thead><tr><th>손해의 무게</th><th class="n">모델이 고른 k</th><th class="n">기준선이 고른 k</th><th class="n">모델 정밀도/재현율</th><th class="n">기준선 정밀도/재현율</th><th class="n">모델 비용</th><th class="n">기준선 비용</th><th class="n">절감</th></tr></thead><tbody>
+<tr><td>놓침 1건 = 오경보 1건</td><td class="n">30%</td><td class="n">20%</td><td class="n">66.9% / 50.5%</td><td class="n">70.2% / 35.4%</td><td class="n">2,038</td><td class="n">2,180</td><td class="n"><b>142 (6.5%)</b></td></tr><tr><td>놓침 1건 = 오경보 2건</td><td class="n">45%</td><td class="n">35%</td><td class="n">60.0% / 68.0%</td><td class="n">60.3% / 53.1%</td><td class="n">2,995</td><td class="n">3,524</td><td class="n"><b>529 (15.0%)</b></td></tr><tr><td>놓침 1건 = 오경보 3건</td><td class="n">65%</td><td class="n">60%</td><td class="n">52.4% / 85.8%</td><td class="n">49.5% / 74.8%</td><td class="n">3,295</td><td class="n">4,155</td><td class="n"><b>860 (20.7%)</b></td></tr><tr><td>놓침 1건 = 오경보 5건</td><td class="n">70%</td><td class="n">95%</td><td class="n">50.8% / 89.6%</td><td class="n">40.9% / 97.8%</td><td class="n">3,804</td><td class="n">4,171</td><td class="n"><b>367 (8.8%)</b></td></tr></tbody></table>
+<div class="cap"><b>표 5.</b> 비용 기반 경고 기준. k는 검증 기간(2018~2020)에서 5% 간격으로 5~100% 중 골랐다. 처음 5~65%로 잡았다가 최적값이 범위 끝에 걸려 100%(전부 경고)까지 넓혔다. 비용은 시험 기간의 c × 놓침 + 오경보이고, 절감의 괄호는 기준선 비용 대비 비율이다.</div>
+<p>모든 c에서 모델의 비용이 낮다(기준선 대비 6.5~20.7% 절감). 놓침을 무겁게 볼수록 경고 범위를 넓히는 것이 유리해지는데, 같은 범위를 경고해도 모델이 더 많이 맞힌다. c를 얼마로 볼지는 이용자(예비 점주)가 정할 문제다. 그래서 서비스에서는 '꼼꼼히 보기(재현율 우선)'와 '엄선해 보기(정밀도 우선)' 같은 선택지로 보여 줄 수 있다.</p>
+
+<h3><span class="no">2.4</span>확률 기준은 해마다 경고 수가 흔들린다</h3>
+<table><thead><tr><th>기준</th><th class="n">연도별 경고 비율(2021 / 2022 / 2023)</th><th class="n">정밀도</th><th class="n">재현율</th></tr></thead><tbody>
+<tr><td>확률 0.3 이상</td><td class="n">51.3% / 52.8% / 60.1%</td><td class="n">55.7%</td><td class="n">77.0%</td></tr><tr><td>확률 0.4 이상</td><td class="n">37.1% / 34.5% / 44.7%</td><td class="n">62.7%</td><td class="n">61.5%</td></tr><tr><td>확률 0.5 이상</td><td class="n">26.2% / 22.9% / 31.6%</td><td class="n">69.0%</td><td class="n">46.9%</td></tr></tbody></table>
+<div class="cap"><b>표 6.</b> 모델 확률로 경고할 때(시험, 참고). 시험 기간 실제 감소 비율은 36.9% / 39.0% / 42.9%다.</div>
+<p>확률 기준은 그해 모델이 내는 확률 수준에 따라 경고 수가 달라진다(0.5 기준 22.9~31.6%). 모델은 시험 기간의 위험을 조금 낮게 본다(예측 평균 35.3~39.7%, 실제 36.9~42.9%). 순위 기준은 해마다 같은 비율을 경고하므로 이런 흔들림이 없다. 그래서 서비스는 순위 기준을 유지한다. 정답 자체의 기준(10% 감소)은 제출본 3.9절에서 이미 8가지로 바꿔 봤고, 모두 모델이 앞섰다(+0.057~+0.135).</p>
+
+<h2>3. 피드백 3 — 거시경제 지표</h2>
+<div class="fb"><b>피드백.</b> 경제 지식을 합쳐서, 연도별로 경제 성장률이 어떤 브랜드의 성장에 기여하는지, 수요가 얼마나 늘었는지도 확인 가능</div>
+
+<h3><span class="no">3.1</span>연간 지표 6개를 예측 시점에 알 수 있는 값으로 붙였다</h3>
+<table><thead><tr><th style="width:28%">변수</th><th>정의(데이터 연도 t 기준)</th><th style="width:32%">출처</th></tr></thead><tbody>
+<tr><td>GDP 실질성장률</td><td>t년 성장률</td><td>한국은행 ECOS 200Y101</td></tr>
+<tr><td>민간소비 증가율</td><td>t년 실질 민간소비 / t-1년 - 1</td><td>ECOS 200Y110</td></tr>
+<tr><td>숙박·음식점업 부가가치 증가율</td><td>t년 실질 부가가치 / t-1년 - 1(외식 수요의 대리 지표)</td><td>ECOS 200Y106</td></tr>
+<tr><td>외식물가 상승률</td><td>소비자물가 '음식 서비스' t년 / t-1년 - 1</td><td>ECOS 901Y009</td></tr>
+<tr><td>기준금리</td><td>t년 말</td><td>ECOS 722Y001</td></tr>
+<tr><td>다음 해 최저임금 인상률</td><td>t+1년 / t년 - 1(t년 8월 고시라 예측 시점에 알려짐)</td><td>최저임금위원회 고시액</td></tr>
+</tbody></table>
+<div class="cap"><b>표 7.</b> 거시경제 변수. 예측 시점은 t년 말 정보공개서가 OpenAPI에 반영된 뒤다(법정 등록 기한은 t+1년 4월 말이지만 실제 반영은 더 늦다. 2026년 11월에도 2025년 말 반영률 77%, 제출본 2.4절). 어느 경우든 위 지표는 그 전에 알려져 있다. ECOS 값은 지금 시점의 개정치라, 실제 예측 시점의 잠정치와는 조금 다를 수 있다.</div>
+
+<h3><span class="no">3.2</span>연도별 감소 비율은 외식물가와 함께 움직였지만, 점이 8개뿐이다</h3>
+<figure class="w85"><img src="../figures_feedback/fb3_macro.png" alt="거시 지표와 연도별 감소 비율">
+<div class="cap"><b>그림 4.</b> 데이터 연도별 다음 해 10% 이상 감소 비율과 거시 지표(점 옆 숫자는 데이터 연도, 2016~2023). r은 상관계수다.</div></figure>
+<p>외식물가 상승률과의 상관이 가장 컸다(r = +0.78). 외식물가가 6~8% 오른 2022·2023년에 다음 해 감소 비율도 39.0%, 42.9%로 높았다. 다음 해 최저임금 인상률은 r = -0.49로, 인상률이 가장 컸던 데이터 연도 2017년(다음 해 16.4% 인상)의 감소 비율이 오히려 가장 낮았다(33.1%). GDP 성장률(r = -0.12)과 숙박·음식점업 부가가치(r = +0.16)는 관계가 약했다. 다만 점이 8개뿐이고, 감소 비율이 해마다 오르는 추세와 외식물가 상승이 겹쳐 있다. 그래서 이 상관을 원인으로 읽으면 안 된다.</p>
+
+<h3><span class="no">3.3</span>모델에 넣어도 효과가 없고, 이유는 구조적이다</h3>
+<p>거시경제 6개를 더하면 검증 평균 AUC가 -0.0004였고 3년 중 나아진 해가 0년이라 채택하지 않았다(표 3). 시험 AUC도 0.7645로 같았다. 효과가 없는 이유는 세 가지다.</p>
+<ul>
+<li><b>같은 해 모든 브랜드에 같은 값이다.</b> 그래서 같은 해 안의 위험 순위는 바꾸지 못한다. 서비스가 쓰는 것은 같은 해 안의 순위다.</li>
+<li><b>배울 수 있는 연도가 너무 적다.</b> 검증 첫해(2018)의 학습 자료는 2016~2017년 두 해뿐이라, 거시 지표도 값이 두 개뿐이다.</li>
+<li><b>확률 수준도 거의 같다.</b> 시험 기간 Brier 점수가 0.1917에서 0.1916로 거의 그대로였다.</li>
+</ul>
+<p>'경제 성장이 어떤 브랜드의 성장에 기여하는가'를 보려면 업종마다 다르게 움직이는 경기 지표(예: 업종별 매출·카드 소비 통계)가 필요하다. 공정위 자료 안에서 그 역할을 하는 '업종 가맹점 총수 증가율'(1.3절)도 효과가 없었다.</p>
+
+<h2>4. 피드백 4 — 사업자(점주) 교체</h2>
+<div class="fb"><b>피드백.</b> 상권 정보 API 활용: 연도별 사업자 번호를 비교해서, 브랜드는 같은데 사업자(사장님)가 바뀐 경우도 확인해 보면서 브랜드에 어떤 영향을 주는지 확인 가능</div>
+
+<h3><span class="no">4.1</span>상권정보에는 사업자번호가 없다</h3>
+<p>소상공인시장진흥공단 상가(상권)정보(2026년 9월 기준, 39개 칼럼)를 확인했다. 칼럼은 상가업소번호, 상호명·지점명, 업종 코드, 주소(시도~건물), 층·호, 경도·위도이고, 사업자등록번호나 대표자는 없다. 가지고 있는 파일도 한 시점(2026년 9월)뿐이라 연도별 비교를 할 수 없다.</p>
+
+<h3><span class="no">4.2</span>같은 정보는 공정위 '명의변경 수'에 있고, 효과는 작다</h3>
+<p>공정위 가맹점 현황의 명의변경 수는 '가맹점주가 가게를 다른 사람에게 넘긴 건수'다. 브랜드와 가게는 그대로이고 사장님만 바뀐 경우로, 피드백이 보려던 바로 그 정보다. 이 값은 이미 모델 변수 '명의변경률'(명의변경 수 ÷ 연초 가맹점 수)로 들어 있다.</p>
+<figure class="w90"><img src="../figures_feedback/fb4_transfer.png" alt="명의변경 여부별 다음 해 감소 비율">
+<div class="cap"><b>그림 5.</b> 명의변경 0건 브랜드와 1건 이상 브랜드의 다음 해 10% 이상 감소 비율(2016~2023, 가맹점 수 구간별). 명의변경이 0건인 브랜드는 작은 브랜드에 몰려 있어 구간을 나눴다.</div></figure>
+<ul>
+<li><b>전체:</b> 10~29곳(37.9% 대 40.9%)과 30~99곳(36.3% 대 39.5%)에서는 명의변경이 있는 브랜드가 다음 해 3%p쯤 더 줄었다. 100곳 이상에서는 반대였다(28.1% 대 24.9%, 0건인 행은 146개뿐).</li>
+<li><b>하락 전환 브랜드(올해 감소 안 함):</b> 모든 구간에서 명의변경이 있는 브랜드가 덜 줄었다(30.4% 대 29.0%, 26.5% 대 23.0%, 16.7% 대 10.1%).</li>
+<li><b>모델에서 빼 보기:</b> 명의변경률을 빼도 검증 AUC -0.0004, 시험 AUC 0.7647로 같았다(표 3). 종료·해지율 같은 다른 변수와 겹치는 정보로 보인다.</li>
+<li><b>해석(확인하지 않은 가설):</b> 이미 줄고 있는 브랜드에서 명의변경은 점주가 빠져나가는 한 방법일 수 있다. 반면 아직 괜찮은 브랜드에서는 권리금을 받고 넘길 수 있는, 거래가 되는 브랜드라는 신호일 수 있다.</li>
+</ul>
+
+<h3><span class="no">4.3</span>더 해 볼 수 있는 것</h3>
+<p>상가정보의 과거 분기 파일을 모으면, 같은 주소·같은 브랜드에서 상가업소번호가 바뀐 경우를 '점주 교체 추정'으로 볼 수 있다. 다만 상가업소번호가 점주가 바뀔 때 함께 바뀌는지부터 확인해야 한다. 또 상호명의 지점 표기가 제각각이라 브랜드 이름을 맞추는 작업이 필요하다. 지방행정 인허가 자료에 영업자 변경이 기록되는지도 확인해 볼 만하다.</p>
+
+<h2>5. 종합과 반영 제안</h2>
+<table><thead><tr><th style="width:12%">피드백</th><th style="width:27%">한 일</th><th style="width:29%">결과</th><th>제출본·발표 반영 제안</th></tr></thead><tbody>
+<tr><td>1. 연도별 EDA</td><td>업종×연도 표, 유행 메뉴 6개 추이, 업종×연도 변수 3개</td><td>EDA는 뚜렷하다. 변수는 검증 -0.0014로 미채택</td><td>그림 1·2를 2장(활용 데이터)에 EDA로 추가. 변수 실험은 3.1절 '해 본 시도'에 한 줄</td></tr>
+<tr><td>2. 0/1 기준</td><td>상위 k%, 비용 기반, 확률 기준</td><td>모든 기준에서 모델이 낫다. 놓침 = 오경보 3건이면 비용 21% 절감</td><td>표 5를 3.5절(혼동행렬 옆)이나 4.5절(서비스)에 추가</td></tr>
+<tr><td>3. 거시경제</td><td>연간 지표 6개 EDA·모델</td><td>외식물가와 r = +0.78(n = 8). 모델 효과 없음</td><td>4.3절 한계와 4.4절 개선 방향에 반영</td></tr>
+<tr><td>4. 점주 교체</td><td>상권정보 칼럼 확인, 명의변경 분석</td><td>사업자번호 없음. 명의변경 효과 작고 방향이 섞임</td><td>4.3절 한계에 한 줄. 질의응답 대비</td></tr>
+</tbody></table>
+<div class="cap"><b>표 8.</b> 피드백별 결과와 반영 제안. 본 모델(변수 25개)과 제출본의 수치는 바꾸지 않는다.</div>
+<p class="small"><b>재현.</b> <code>src/11a_fetch_macro.py</code>가 ECOS 공개 견본 키로 2015~2024년 지표를 받아 <code>data/external/macro_annual.csv</code>를 만들고, <code>src/11_feedback_experiments.py</code>가 실험과 그림을, <code>src/12_feedback_report.py</code>가 이 문서를 만든다. 환경은 v2와 같은 Python 3.13.9, scikit-learn 1.8.0, pandas 3.0.2다. scikit-learn 1.9에서는 2016~2017년에 값이 하나도 없는 '작년 증감률' 열 때문에 학습이 멈춘다.</p>
+</body></html>
