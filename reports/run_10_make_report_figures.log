@@ -1,3 +1,0 @@
-[구성] [('올해 감소', 2814), ('전환점(올해 감소 안 함)', 1788), ('올해 증감률 미관측', 861)] 합계 5463 놓침 48.5%
-[사례] 브랜드 27 | 위험 상위 6개 모두 감소: True | 나머지 21개 중 감소: 0
-그림 저장: ['fig01_decline_trend.png', 'fig02_decline_composition.png', 'fig03_time_split.png', 'fig04_test_auc.png', 'fig05_subgroups.png', 'fig06_importance.png', 'fig07_ablation.png', 'fig08_coffee_cases.png', 'fig09_mockup.png']

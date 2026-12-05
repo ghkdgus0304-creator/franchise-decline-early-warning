@@ -1,22 +1,16 @@
 # 프랜차이즈 브랜드 생존 가능성 예측 프로젝트 (v2)
 
-> **GitHub 공개본 안내 (2026-11-26)**
-> - 원자료(`data/raw/`)는 압축본(`.csv.gz`)만 올렸다. 압축을 푼 `.csv`(최대 117MB)는 GitHub 파일당 한도(100MB)를 넘어 뺐고, 모든 스크립트는 압축본을 바로 읽는다.
-> - 학회 발표 템플릿(pptx)은 올리지 않았다.
-> - 인증키(`DATA_GO_KR_KEY`, `SEOUL_API_KEY`)는 저장소에 없다. 원자료를 새로 받을 때만 환경변수로 넘긴다.
-> - 서비스 목업은 `app/index.html`을 내려받아 브라우저로 열면 된다(서버 불필요).
-
 CODE 3-2 머신러닝 프로젝트 · v1 2026-11-10 → **v2 2026-11-16**(11-22 개정) · 상태: **전국 데이터 확보, 모델·평가·보고서·서비스 목업 완료**
 
 - **2026-11-22 개정(제출본 21쪽, 분량 조정 전):** 분석 방법 검토(`분석방법_검토결과_2026-11-22.md`)와 중간발표 피드백 추가 실험을 제출본에 모두 반영했다. 새 절은 3.10(연도·업종·메뉴 EDA), 3.11(추가 변수·대안 방법, 표 13·14), 3.12(경고 기준, 표 15), 3.13(경제 지표·점주 교체)이고, 2.4·3.3·3.5·3.7·3.8·4.3·4.4·4.5절과 표 6을 고쳤다. 새 변수는 모두 미채택이라 본 모델과 기존 수치는 그대로다. 가이드라인(15쪽)보다 6쪽 많아 줄일 부분은 읽으면서 정한다. PDF는 Apple SD Gothic Neo가 없는 환경에서 Noto Sans CJK로 인쇄했다(원래 제출본도 같은 환경에서 14쪽으로 같게 나옴). 맥에서 아래 인쇄 명령으로 다시 만들면 원래 글꼴로 나온다. 상세 보고서(26쪽)와 이해 가이드는 11월 16\~17일 상태 그대로다.
 - **2026-11-23 용어 변경:** ‘전환점’을 ‘하락 전환 브랜드’(올해 가맹점이 줄지 않은 브랜드)로 모든 문서·그림·코드·결과 JSON에서 바꿨다(`v2_수정내역.md` 8절).
+- **2026-11-28 개정(제출본 23쪽, 분량 조정 전):** 피드백 1 보충(패널 분석 · 연도 공통효과)과 본부 변경 신호, 2024년 부분 홀드아웃을 실험해 제출본에 반영했다(`src/18_panel_hq_holdout.py`, `v2_수정내역.md` 9절). 새 변수는 채택 기준을 넘지 못해 본 모델은 그대로다. 18단계는 `pip install pyfixest==0.70.0`이 필요하다.
+- **2026-11-28 정리:** 이전 버전 보고서(상세본 v2, 피드백반영, 이해 가이드)와 그 문서들만 쓰던 그림(figures/, fb2·fb3·fb4)은 `reports/_to_delete/`로 옮겼다. 최종 보고서는 제출본 하나다.
+- **15쪽 분량 조정본(2026-11-28):** `reports/프랜차이즈_브랜드_쇠퇴_예측_보고서_제출본_15쪽.pdf`(원본 HTML: `reports/report_src/report_submit_15p.html`). 표지부터 느낀점까지 15쪽이고 부록 · 재현 · 참고 자료는 그 뒤에 있다. 원래 제출본(23쪽)은 그대로 두었다. 수치는 같고, 중복 설명과 일부 그림 · 표를 덜어 냈다(`v2_수정내역.md` 10절).
 - **제출용 보고서(PDF, 학회 가이드라인판):** `reports/프랜차이즈_브랜드_쇠퇴_예측_보고서_제출본.pdf` (원본 HTML: `reports/report_src/report_submit.html`, 그림: `reports/figures_submit/`)
   - 목차는 가이드라인의 1. 문제 정의 및 주제 · 2. 활용 데이터 · 3. 방법론 및 인사이트 · 4. 결론 및 활용방안 · 5. 느낀점을 따른다.
   - 본문은 10pt, 소제목은 핵심문장, 시각자료 아래에는 번호와 설명을 단다. 활용 컬럼만 본문(표 3)에 두고, 전체 컬럼은 부록 A에 둔다.
   - 5장 느낀점과 표지의 팀원 이름은 비워 두었다. HTML을 고친 뒤 아래 인쇄 명령으로 PDF를 다시 만든다.
-- **보고서 이해 가이드(PDF, 14쪽):** `reports/프랜차이즈_브랜드_쇠퇴_예측_보고서_이해가이드.pdf` (원본 HTML: `reports/report_src/guide.html`). 제출본을 처음 읽는 사람을 위해 핵심 개념 8가지, 절별 해설, 용어 찾아보기를 담았다. 새 분석은 없고 수치는 제출본과 같다. 1.3절의 실제 사례(이춘봉인생치킨) 하나만 같은 공정위 자료에서 따로 뽑은 값이다.
-- **중간발표 피드백 반영 결과(PDF, 8쪽, 2026-11-19 · 11-22 보완):** `reports/프랜차이즈_브랜드_쇠퇴_예측_피드백반영.pdf` (원본: `src/12_feedback_report.py` → `reports/report_src/feedback.html`, 실험: `src/11a_fetch_macro.py`, `src/11_feedback_experiments.py` → `reports/feedback_results.json`, 그림 `reports/figures_feedback/`). 피드백 4가지(연도별 EDA·업종·유행 메뉴, 0/1 경고 기준, 거시경제, 점주 교체)를 실험했다. 새 변수는 검증(2018\~2020)으로만 채택을 정했고, 업종×연도 3개(-0.0014)와 거시경제 6개(-0.0004) 모두 기준(+0.003)에 못 미쳐 본 모델은 그대로다. 경고 기준은 상위 5\~50% 모든 경우와 비용 기반 기준에서 모델이 낫다(놓침 = 오경보 3건이면 비용 21% 절감). 후속으로 시차 변수 8개도 시험했으나(`src/13_lag_features.py`) 검증 3년 모두 낮아져 미채택했다. 11-22 추가 실험(결과는 제출본 3.10\~3.13절): 메뉴 단위 유행 변수(`src/14_menu_trend.py`, 검증 -0.0030, 미채택)와 메뉴 수요 예측(‘변화 없음’과 비슷해 목업에 추이만 표시), 업종별 서비스업생산지수(`src/15_industry_macro.py`, KOSIS, 검증 +0.0001, 미채택)와 업종별 경기 민감도 그림, 서울 인허가로 추정한 점주 교체(`src/16_owner_change_seoul.py`, 공정위 명의변경 기대값의 12%만 포착), 대안 방법·도메인 근거 점검(`src/17_review_checks.py`). 피드백반영 문서 표 7의 ‘예측 시점 t+1년 5월’ 서술도 고쳤다. 실행 환경은 v2와 같은 Python 3.13.9·scikit-learn 1.8.0이어야 한다(1.9에서는 2016\~2017년에 값이 없는 '작년 증감률' 열 때문에 학습이 멈춘다).
-- 상세 보고서(PDF, 26쪽): `reports/프랜차이즈_브랜드_쇠퇴_예측_보고서_v2.pdf` (원본 HTML: `reports/report_src/report.html`)
 - 서비스 목업: `app/index.html`
 - v1과 달라진 점: `v2_수정내역.md`
 
@@ -192,11 +186,12 @@ CODE 3-2 머신러닝 프로젝트 · v1 2026-11-10 → **v2 2026-11-16**(11-22 
 │   ├── 14_menu_trend.py           메뉴 단위 유행 변수(A안)·메뉴 수요 예측(B안) → reports/menu_results.json, data/processed/menu_year_panel.csv·brand_menu.csv, fb6
 │   ├── 15_industry_macro.py       업종별 서비스업생산지수(KOSIS) 변수·업종별 경기 민감도 → reports/industry_macro_results.json, data/external/kosis_service_index_food.csv, fb7
 │   ├── 16_owner_change_seoul.py   서울 인허가로 점주 교체 추정 vs 공정위 명의변경 → reports/owner_change_results.json
-│   └── 17_review_checks.py        분석 방법 검토의 대안 방법·도메인 근거 점검 → reports/review_checks.json
-└── reports/  ftc_results.json, ftc_extra_checks.json, feasibility_seoul_only.json, figures/, report_src/, run_*.log, 결과 보고서 PDF
+│   ├── 17_review_checks.py        분석 방법 검토의 대안 방법·도메인 근거 점검 → reports/review_checks.json
+│   └── 18_panel_hq_holdout.py     패널 분석(브랜드·연도 고정효과)·본부 변경·2024 부분 홀드아웃 → reports/panel_results.json
+└── reports/  ftc_results.json, ftc_extra_checks.json, feasibility_seoul_only.json, figures_submit/, figures_feedback/, report_src/(report_submit.html), 제출본 PDF
 ```
 
-실행(Python 3.13, `pip install -r requirements.txt`):
+실행(Python: `/Users/gimhwanghyeon/CODE_Project/.venv`):
 ```bash
 export DATA_GO_KR_KEY=발급받은키      # 파일에 적지 않는다. 수집할 때만 필요
 python src/04_fetch_ftc.py            # 약 230회 호출, 몇 분 (data/raw에 수집본이 있으면 생략)
@@ -205,7 +200,7 @@ python src/07_extra_checks.py && python src/08_make_figures.py         # 1분 �
 python src/09_build_service_mockup.py                                   # 서비스 목업
 python src/10_make_report_figures.py                                    # 제출용 보고서 그림
 python src/14_menu_trend.py && python src/15_industry_macro.py          # 11-22 추가 실험(각 몇 분)
-python src/16_owner_change_seoul.py && python src/17_review_checks.py   # 14를 먼저 돌려야 09(목업)의 메뉴 동향이 채워진다
+python src/16_owner_change_seoul.py && python src/17_review_checks.py && python src/18_panel_hq_holdout.py   # 14를 먼저 돌려야 09(목업)의 메뉴 동향이 채워진다
 # PDF 인쇄(Chrome): 제출본 예시
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer \
   --print-to-pdf="$PWD/reports/프랜차이즈_브랜드_쇠퇴_예측_보고서_제출본.pdf" "file://$PWD/reports/report_src/report_submit.html"

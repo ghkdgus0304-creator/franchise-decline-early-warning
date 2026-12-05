@@ -5,3 +5,4 @@ pandas==3.0.2
 numpy
 scipy
 matplotlib
+pyfixest==0.70.0   # 18단계 패널 분석(고정효과 회귀)
